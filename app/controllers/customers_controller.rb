@@ -6,6 +6,7 @@ class CustomersController < ApplicationController
   end
 
   def show
+    @customers = Customer.all
   end
 
   def article_params

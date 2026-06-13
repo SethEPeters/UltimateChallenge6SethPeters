@@ -25,9 +25,9 @@ ActiveAdmin.register Customer do
       row :phone_number
       row :email_address
       row :notes
-      row :image do |product|
-        if product.image.attached?
-          image_tag product.image, style: "width: 200px;"
+      row :image do |customer|
+        if customer.image.attached?
+          image_tag customer.image, style: "width: 200px;"
         end
       end
     end
