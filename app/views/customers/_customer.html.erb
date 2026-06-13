@@ -1,18 +1,18 @@
 <h1>Customers#_customer</h1>
 <p>Find me in app/views/customers/customer.html.erb</p>
 
-<ol>
-  <% customers.each do |customer| %>
-    <li><%= customer.full_name %></li>
-    <ol>
-      <li>Phone Number: <%= customer.phone_number %></li>
-      <li>Email: <%= customer.email_address %></li>
-      <li>Notes: <%= customer.notes %></li>
-      <li>Image:
-        <% if customer.image.attached? %>
-            <%= image_tag(customer.image, width: '200px') %>
-        <% end %>
-      </li>
-    </ol>
-  <% end %>
-</ol>
+<div>
+  <ol>
+      <li><%= customer.full_name %></li>
+      <ol>
+        <li>Phone Number: <%= customer.phone_number %></li>
+        <li>Email: <%= customer.email_address %></li>
+        <li>Notes: <%= customer.notes %></li>
+        <li>Image:
+          <% if customer.image.attached? %>
+              <%= image_tag(customer.image, width: '200px') %>
+          <% end %>
+        </li>
+      </ol>
+  </ol>
+</div>

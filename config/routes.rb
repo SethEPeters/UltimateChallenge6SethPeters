@@ -1,7 +1,9 @@
 Rails.application.routes.draw do
-  get "customers/index"
+  get 'customers' => 'customers#index', as: 'customers'
   get "customers/create"
   get "customers/show"
+  get "customers/alphabetized"
+  get "customers/missing_email"
 
   devise_for :admin_users, ActiveAdmin::Devise.config
   ActiveAdmin.routes(self)

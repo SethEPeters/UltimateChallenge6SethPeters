@@ -1,0 +1,9 @@
+<h1>Customers#missing_email</h1>
+<p>Find me in app/views/customers/missing_email.html.erb</p>
+
+<a href="http://localhost:3000/customers/alphabetized">Alphabetized</a>
+<a href="http://localhost:3000/customers/">Index</a>
+
+ <% @customers.each do |customer| %>
+  <%= render "customer", customer: customer %>
+<% end %>
